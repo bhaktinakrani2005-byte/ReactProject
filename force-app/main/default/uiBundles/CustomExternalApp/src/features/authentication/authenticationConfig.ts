@@ -36,7 +36,7 @@ export const ROUTES = {
  */
 export const API_ROUTES = {
 	// W-21253864: Logout URL integration is not currently supported
-	LOGOUT: "/contact-login",
+	LOGOUT: "/",
 } as const;
 
 /**

@@ -10,7 +10,7 @@ export default function AppLayout() {
 
 	const isActive = (path: string) => location.pathname === path;
 
-	const toggleMenu = () => setIsOpen(!isOpen);
+	// const toggleMenu = () => setIsOpen(!isOpen);
 
 	const navigationRoutes: { path: string; label: string }[] = getAllRoutes()
 		.filter(
@@ -37,7 +37,7 @@ export default function AppLayout() {
 						</Link>
 						<div className="flex items-center gap-2">
 							<AuthMenu />
-							<Button
+							{/* <Button
 								variant="ghost"
 								size="icon"
 								onClick={toggleMenu}
@@ -59,7 +59,7 @@ export default function AppLayout() {
 										}`}
 									/>
 								</div>
-							</Button>
+							</Button> */}
 						</div>
 					</div>
 					{isOpen && (
