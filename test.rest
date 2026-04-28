@@ -1,0 +1,18 @@
+###
+
+GET https://example.com/topics/1 HTTP/1.1
+
+###
+
+POST http://localhost:5173/services/apexrest/createCase HTTP/1.1
+content-type: application/json
+
+{
+    "Subject":"Tese2",
+        "Description": "demo test react.",
+        "Priority": "High",
+        "Status":"medium",
+        "Type": "Question",
+        "Origin": "Emial",
+        "ContactId": "003Pw00000yTCuTIAW"
+}

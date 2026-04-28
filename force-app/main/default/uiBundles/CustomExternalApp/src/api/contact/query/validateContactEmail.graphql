@@ -1,0 +1,19 @@
+query ValidateContactEmail($email: Email!) {
+  uiapi {
+    query {
+      Contact(where: { Email: { eq: $email } }) {
+        edges {
+          node {
+            Id
+            Name {
+              value
+            }
+            Email {
+              value
+            }
+          }
+        }
+      }
+    }
+  }
+}

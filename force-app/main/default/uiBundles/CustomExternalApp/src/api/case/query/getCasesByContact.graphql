@@ -1,0 +1,43 @@
+query GetCasesByContact($contactId: ID!) {
+  uiapi {
+    query {
+      Case(
+        where: { ContactId: { eq: $contactId } }
+        orderBy: { CreatedDate: { order: DESC } }
+      ) {
+        edges {
+          node {
+            Id
+            CaseNumber {
+              value
+            }
+            Subject {
+              value
+            }
+            Description {
+              value
+            }
+            Status {
+              value
+            }
+            Priority {
+              value
+            }
+            Type {
+              value
+            }
+            Origin {
+              value
+            }
+            CreatedDate {
+              value
+            }
+            LastModifiedDate {
+              value
+            }
+          }
+        }
+      }
+    }
+  }
+}

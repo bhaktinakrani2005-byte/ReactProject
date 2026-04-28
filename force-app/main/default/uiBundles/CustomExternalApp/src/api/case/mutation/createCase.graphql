@@ -1,0 +1,30 @@
+mutation CreateCase($input: CaseCreateInput!) {
+  uiapi {
+    CaseCreate(input: $input) {
+      Record {
+        Id
+        CaseNumber {
+          value
+        }
+        Subject {
+          value
+        }
+        Description {
+          value
+        }
+        Status {
+          value
+        }
+        Priority {
+          value
+        }
+        Type {
+          value
+        }
+        Origin {
+          value
+        }
+      }
+    }
+  }
+}
